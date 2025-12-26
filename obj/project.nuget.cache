@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "n1SJuw6fht4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hlz\\wsADO\\wsADO.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hlz\\.nuget\\packages\\mysqlconnector\\2.5.0\\mysqlconnector.2.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
